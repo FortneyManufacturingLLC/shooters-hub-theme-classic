@@ -1,0 +1,13 @@
+{
+  "name": "@competition-hub/theme-classic",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "theme.json",
+    "theme.css",
+    "README.md",
+    "LICENSE",
+    "ASSETS.md"
+  ]
+}

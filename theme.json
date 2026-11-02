@@ -1,0 +1,21 @@
+{
+  "protocolVersion": 1,
+  "id": "classic",
+  "name": "Classic",
+  "parent": null,
+  "styles": [
+    "theme.css"
+  ],
+  "tokens": {
+    "surface": "#fafaf7",
+    "ink": "#14201d",
+    "muted": "#536157",
+    "accent": "#ed6a00",
+    "line": "#dce1dc",
+    "radius": "8px"
+  },
+  "layout": {
+    "navigation": "header",
+    "density": "comfortable"
+  }
+}

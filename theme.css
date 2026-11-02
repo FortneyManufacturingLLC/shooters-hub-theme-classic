@@ -1,0 +1,2 @@
+/* Presentation only. Authorization is always enforced by the provider. */
+.hub-site{background:var(--hub-surface);color:var(--hub-ink);font-family:system-ui,sans-serif}.hub-header{border-bottom:1px solid var(--hub-line)}.hub-hero h1{font-family:Georgia,serif}.hub-button{border-radius:var(--hub-radius)}
