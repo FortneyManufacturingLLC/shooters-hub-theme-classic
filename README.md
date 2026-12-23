@@ -15,3 +15,9 @@ Fork this theme or create a child manifest whose `parent` is this theme ID. Pres
 ## Current scope
 
 This is presentation, not the Hub backend, auth service or MatchOps. Canonical Hub entity-page integration is still planned. Do not add independent scoring or account engines to a theme.
+
+## Licensing
+
+MIT-licensed; see [`LICENSE`](LICENSE). Deployment artwork is handled separately; see [`ASSETS.md`](ASSETS.md).
+
+These licensing choices are guided by Fortney Manufacturing LLC's [Open Source, Community Stewardship & Intellectual Property Policy](https://github.com/FortneyManufacturingLLC/governance#readme), which explains how we choose licenses, handle contributions, and offer alternative commercial licensing.
